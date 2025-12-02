@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>M/S. ABDULLAH ENTERPRISE - Official Portal</title>
+<style>
+    body {
+        font-family: 'Times New Roman', serif;
+        margin: 0;
+        padding: 0;
+        position: relative;
+        background: linear-gradient(to bottom, #f4f4f9, #ffffff);
+        color: #000;
+    }
+
+    /* FULL PAGE WATERMARK */
+    body::before {
+        content: "";
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        width: 80%;
+        height: 80%;
+        background: url('https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Government_Seal_of_Bangladesh.svg/2048px-Government_Seal_of_Bangladesh.svg.png') no-repeat center center;
+        background-size: contain;
+        opacity: 0.08;
+        transform: translate(-50%, -50%);
+        z-index: 0;
+    }
+
+    header {
+        width: 100%;
+        background-color: #ffeb3b; /* full yellow background */
+        text-align: center;
+        padding: 20px;
+        border-bottom: 3px solid #004080;
+        position: relative;
+        z-index: 1;
+    }
+
+    header img {
+        height: 80px;
+        margin: 0 15px;
+        vertical-align: middle;
+    }
+
+    header h1 {
+        font-size: 28px;
+        font-weight: bold;
+        color: red; /* important text in red */
+        margin: 10px 0 0 0;
+    }
+
+    header p {
+        color: white; /* other text in white */
+        margin: 5px 0 0 0;
+        font-size: 18px;
+    }
+
+    h2 {
+        text-align: center;
+        background: #0a3d62;
+        color: white;
+        padding: 12px;
+        border-radius: 5px;
+        margin-top: 30px;
+        letter-spacing: 1px;
+        position: relative;
+        z-index: 1;
+    }
+
+    .section {
+        width: 85%;
+        margin: 20px auto;
+        background: #ffffffd5;
+        padding: 20px;
+        border-radius: 8px;
+        border: 2px solid #0a3d62;
+        box-shadow: 0 0 8px #666;
+        position: relative;
+        z-index: 1;
+    }
+
+    .info-block {
+        margin: 8px 0;
+        font-size: 18px;
+    }
+
+    .label {
+        font-weight: bold;
+    }
+
+    .copy-btn {
+        margin-left: 10px;
+        padding: 4px 10px;
+        font-size: 14px;
+        cursor: pointer;
+        background: #0a3d62;
+        color: white;
+        border: none;
+        border-radius: 4px;
+    }
+
+    .logos {
+        text-align: center;
+        margin-bottom: 15px;
+    }
+
+    iframe {
+        width: 100%;
+        height: 500px;
+        border: 2px solid #0a3d62;
+        border-radius: 6px;
+        margin-top: 10px;
+    }
+
+    .pdf-title {
+        text-align: center;
+        font-weight: bold;
+        color: #004080;
+        margin-top: 15px;
+    }
+
+    footer {
+        text-align: center;
+        padding: 15px;
+        background-color: #004080;
+        color: white;
+        margin-top: 20px;
+        font-size: 16px;
+        position: relative;
+        z-index: 1;
+    }
+</style>
+
+<script>
+function copyText(text) {
+    navigator.clipboard.writeText(text);
+    alert("Copied: " + text);
+}
+</script>
+
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logos">
+        <img src="https://etaxnbr.gov.bd/assets/img/background/NBR_logo.jpg" alt="NBR Logo">
+        <img src="https://vat.gov.bd/sap/public/bc/ui2/zmcf_pub/public_info/img/VATLogo.png" alt="VAT Logo">
+        <img src="https://etaxnbr.gov.bd/assets/img/logo/eReturn_logo_png.png" alt="eReturn Logo">
+    </div>
+    <h1>M/S. ABDULLAH ENTERPRISE</h1>
+    <p>Official Portal of Business & Tax Documents</p>
+</header>
+
+<!-- SECTION 1: Owner Info -->
+<h2>M/S. ABDULLAH ENTERPRISE (Owner Information)</h2>
+<div class="section">
+    <div class="info-block"><span class="label">Name:</span> MD. JABAIDUR RAHMAN</div>
+    <div class="info-block"><span class="label">NID:</span> 6903538608</div>
+    <div class="info-block"><span class="label">Date of Birth:</span> 25/12/1982</div>
+    <div class="info-block"><span class="label">Designation:</span> Owner</div>
+    <div class="info-block"><span class="label">Mobile:</span> 01711034610</div>
+    <div class="info-block"><span class="label">Email:</span> jobaidurrahaman78@gmail.com</div>
+    <div class="info-block"><span class="label">Father:</span> Md. Golam Mostafa Sarkar</div>
+    <div class="info-block"><span class="label">Mother:</span> Mst. Jibon Sarkar</div>
+    <div class="info-block"><span class="label">TIN:</span> 22437883343</div>
+    <div class="info-block"><span class="label">BIN:</span> 006725728-1005</div>
+</div>
+
+<!-- SECTION 2: E-Tin -->
+<h2>E‑TIN RETURN LOGIN</h2>
+<div class="section">
+    <div class="logos">
+        <img src="https://etaxnbr.gov.bd/assets/img/background/NBR_logo.jpg" height="80">
+        <img src="https://etaxnbr.gov.bd/assets/img/logo/eReturn_logo_png.png" height="80">
+    </div>
+
+    <div class="info-block">
+        <span class="label">Website:</span> <a href="https://etaxnbr.gov.bd/#/user-panel/home" target="_blank">etaxnbr.gov.bd</a>
+    </div>
+
+    <div class="info-block">
+        <span class="label">TIN Username:</span> 224378883343
+        <button class="copy-btn" onclick="copyText('224378883343')">Copy</button>
+    </div>
+
+    <div class="info-block">
+        <span class="label">TIN Password:</span> tin.pass@2025.ABDULLAH
+        <button class="copy-btn" onclick="copyText('tin.pass@2025.ABDULLAH')">Copy</button>
+    </div>
+
+    <div class="pdf-title">PDF 1: TIN Certificate</div>
+    <iframe src="https://drive.google.com/file/d/1EPsj4pOeIDfLgQHQKxLR5lMxBTrAVql5/preview" allowfullscreen></iframe>
+</div>
+
+<!-- SECTION 3: VAT LOGIN -->
+<h2>VAT LOGIN (BIN System)</h2>
+<div class="section">
+    <div class="logos">
+        <img src="https://vat.gov.bd/sap/public/bc/ui2/zmcf_pub/public_info/img/VATLogo.png" height="80">
+        <img src="https://vat.gov.bd/sap/public/bc/ui2/zmcf_pub/public_info/img/vat_left_logo.png" height="80">
+    </div>
+
+    <div class="info-block">
+        <span class="label">Website:</span> <a href="https://vat.gov.bd/sap/bc/ui5_ui5/sap/zmcf_pri/index.html#/Logon" target="_blank">vat.gov.bd</a>
+    </div>
+
+    <div class="info-block">
+        <span class="label">Username:</span> 01711034610
+        <button class="copy-btn" onclick="copyText('01711034610')">Copy</button>
+    </div>
+
+    <div class="info-block">
+        <span class="label">Password:</span> vat.pass@2025.ABDULLAH
+        <button class="copy-btn" onclick="copyText('vat.pass@2025.ABDULLAH')">Copy</button>
+    </div>
+
+    <div class="pdf-title">PDF 2: BIN Certificate</div>
+    <iframe src="https://drive.google.com/file/d/1IhIOg1zpwqE-sC6upmg1ZlE1MN89yWJc/preview" allowfullscreen></iframe>
+</div>
+
+<!-- SECTION 4: Gmail Reply -->
+<h2>Gmail Reply from NBR.gov.bd</h2>
+<div class="section">
+    <div class="pdf-title">PDF 3: Gmail Reply from NBR.gov.bd</div>
+    <iframe src="https://drive.google.com/file/u/0/d/1mrSA50sRCJZXsLpTrUz9viHI1uFQv7bC/preview" allowfullscreen></iframe>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    &copy; 2025 M/S. ABDULLAH ENTERPRISE | All Rights Reserved
+</footer>
+
+</body>
+</html>
